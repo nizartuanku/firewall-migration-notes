@@ -12,6 +12,15 @@ Each note is a thing that cost someone a cut-over window.
 |---|---|---|
 | [Central NAT on FortiGate](fortigate-central-nat.md) | FortiGate ← ASA / PAN-OS | The mode has to be chosen before the policy set is built, and the policy destination address means something different in each mode |
 
+## Longer guides
+
+Full walk-throughs for a whole migration direction: the concept mapping, the traps, and the order to work in.
+
+- [Cisco ASA to Palo Alto](https://nizartuanku.github.io/cisco-asa-to-palo-alto.html) — security levels, twice NAT, App-ID
+- [Cisco ASA to FortiGate](https://nizartuanku.github.io/cisco-asa-to-fortigate.html) — the egress interface an ACL never states, central NAT first
+- [FortiGate to Palo Alto](https://nizartuanku.github.io/fortigate-to-palo-alto.html) — intrazone traffic allowed by default, the NAT destination that flips
+- [After Expedition](https://nizartuanku.github.io/expedition-alternative.html) — what each vendor migration tool can and cannot do
+
 ## Planned
 
 - ASA implicit permit: what a higher security level allowed that was never written as a rule, and why PAN-OS and FortiGate deny it
